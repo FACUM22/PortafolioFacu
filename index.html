@@ -25,13 +25,15 @@
 </head>
 <body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
 
 <header class="top">
   <a class="logo" href="#inicio" aria-label="FacuDev, inicio"><i class="fa-solid fa-code" aria-hidden="true"></i> Facu<span>Dev</span></a>
   <nav aria-label="Principal">
     <a href="#inicio" class="on"><i class="fa-solid fa-house" aria-hidden="true"></i><span>Inicio</span></a>
-    <a href="#sobre-mi"><i class="fa-solid fa-user" aria-hidden="true"></i><span>Sobre mí</span></a>
     <a href="#servicios"><i class="fa-solid fa-gear" aria-hidden="true"></i><span>Servicios</span></a>
+    <a href="#proceso"><i class="fa-solid fa-list-check" aria-hidden="true"></i><span>Proceso</span></a>
+    <a href="#sobre-mi"><i class="fa-solid fa-user" aria-hidden="true"></i><span>Sobre mí</span></a>
     <a href="#proyectos"><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>Proyectos</span></a>
     <a href="#contacto"><i class="fa-solid fa-envelope" aria-hidden="true"></i><span>Contacto</span></a>
   </nav>
@@ -79,20 +81,23 @@
     </div>
   </section>
 
+  <section id="proceso" class="block wrap">
+    <h2><span class="dash" aria-hidden="true"></span>Cómo <em>trabajo</em></h2>
+    <p class="sub">Un proceso simple, de la idea a la web publicada</p>
+    <ol class="steps">
+      <li class="step"><h3>Conversamos</h3><p>Me contás tu idea y qué necesita tu negocio.</p></li>
+      <li class="step"><h3>Diseño</h3><p>Armo la estructura y el diseño de tu sitio.</p></li>
+      <li class="step"><h3>Desarrollo</h3><p>Programo y pruebo que todo funcione, también en el celular.</p></li>
+      <li class="step"><h3>Lanzamiento y soporte</h3><p>Publico el sitio y sigo disponible para mantenerlo.</p></li>
+    </ol>
+  </section>
   <section id="sobre-mi" class="block wrap">
     <div class="about">
       <img class="foto" src="img/facundo.webp" width="720" height="788" loading="lazy" alt="Facundo Muñoz en su escritorio de trabajo, con código abierto en el monitor">
       <div>
         <h2><span class="dash" aria-hidden="true"></span>Sobre <em>mí</em></h2>
-        <p>Soy un desarrollador web apasionado por la tecnología y el diseño digital, y estudiante de Ingeniería en Sistemas. Me especializo en crear soluciones eficientes, con un enfoque en la experiencia del usuario y el rendimiento.</p>
-        <ul class="tech" aria-label="Tecnologías">
-          <li title="HTML5"><i class="devicon-html5-plain colored" aria-hidden="true"></i><span>HTML</span></li>
-          <li title="CSS3"><i class="devicon-css3-plain colored" aria-hidden="true"></i><span>CSS</span></li>
-          <li title="JavaScript"><i class="devicon-javascript-plain colored" aria-hidden="true"></i><span>JavaScript</span></li>
-          <li title="Node.js"><i class="devicon-nodejs-plain colored" aria-hidden="true"></i><span>Node.js</span></li>
-          <li title="PostgreSQL"><i class="devicon-postgresql-plain colored" aria-hidden="true"></i><span>PostgreSQL</span></li>
-          <li title="GitHub"><i class="devicon-github-original" aria-hidden="true"></i><span>GitHub</span></li>
-        </ul>
+        <p>Soy un desarrollador web apasionado por la tecnología y el diseño digital. Me especializo en crear soluciones eficientes, con un enfoque en la experiencia del usuario y el rendimiento.</p>
+        <ul class="edu"><li><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i><span><strong>Ingeniería en Sistemas</strong> · Cursando actualmente</span></li><li><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i><span><strong>Bachillerato Tecnológico</strong> · Liceo Impulso, finalizado</span></li></ul>
       </div>
       <aside class="values">
         <ul>
@@ -105,6 +110,27 @@
     </div>
   </section>
 
+  <section id="tecnologias" class="block wrap">
+    <h2><span class="dash" aria-hidden="true"></span>Mis <em>Tecnologías</em></h2>
+    <p class="sub">Con lo que construyo cada proyecto</p>
+    <div class="stack">
+      <div class="group"><h3>Frontend</h3><ul class="tech">
+        <li><i class="devicon-html5-plain colored" aria-hidden="true"></i><span>HTML</span></li>
+        <li><i class="devicon-css3-plain colored" aria-hidden="true"></i><span>CSS</span></li>
+        <li><i class="devicon-javascript-plain colored" aria-hidden="true"></i><span>JavaScript</span></li></ul></div>
+      <div class="group"><h3>Backend</h3><ul class="tech">
+        <li><i class="devicon-nodejs-plain colored" aria-hidden="true"></i><span>Node.js</span></li>
+        <li><i class="devicon-express-original" aria-hidden="true"></i><span>Express</span></li>
+        <li><i class="fa-solid fa-plug" style="color:var(--p3)" aria-hidden="true"></i><span>APIs REST</span></li></ul></div>
+      <div class="group"><h3>Datos</h3><ul class="tech">
+        <li><i class="devicon-postgresql-plain colored" aria-hidden="true"></i><span>PostgreSQL</span></li>
+        <li><i class="fa-solid fa-database" style="color:#3ecf8e" aria-hidden="true"></i><span>Supabase</span></li></ul></div>
+      <div class="group"><h3>Pagos y herramientas</h3><ul class="tech">
+        <li><i class="fa-solid fa-credit-card" style="color:#4cc3ff" aria-hidden="true"></i><span>Mercado Pago</span></li>
+        <li><i class="devicon-git-plain colored" aria-hidden="true"></i><span>Git</span></li>
+        <li><i class="devicon-github-original" aria-hidden="true"></i><span>GitHub</span></li></ul></div>
+    </div>
+  </section>
   <section id="proyectos" class="block wrap">
     <h2><span class="dash" aria-hidden="true"></span>Mis <em>Proyectos</em></h2>
     <p class="sub">Trabajos reales para negocios reales</p>
@@ -128,30 +154,98 @@
 
   <section id="contacto" class="block wrap contact">
     <h2><span class="dash" aria-hidden="true"></span>Hablemos de <em>tu proyecto</em></h2>
-    <p class="sub">Contame qué necesitás y te respondo con una propuesta.</p>
-    <div class="actions">
-      <a class="btn primary" href="https://wa.me/59896215385?text=Hola%20Facundo%2C%20vi%20tu%20portfolio" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp</a>
-      <a class="btn ghost" href="mailto:facuweb386@gmail.com"><i class="fa-regular fa-envelope" aria-hidden="true"></i> facuweb386@gmail.com</a>
-      <a class="btn ghost" href="https://instagram.com/facu.web_" target="_blank" rel="noopener"><i class="fa-brands fa-instagram" aria-hidden="true"></i> @facu.web_</a>
+    <p class="sub">Completá el formulario y se abre WhatsApp con tu mensaje listo para enviar.</p>
+    <div class="contact-grid">
+      <form id="form" class="form">
+        <label>Tu nombre<input name="nombre" required autocomplete="name" placeholder="Ej: María"></label>
+        <label>¿Qué necesitás?
+          <select name="tipo" required>
+            <option value="">Elegí una opción</option>
+            <option>Una página web</option><option>Una tienda online</option><option>Un sistema a medida</option><option>Mantenimiento de mi sitio</option><option>Otra cosa</option>
+          </select>
+        </label>
+        <label>Contame sobre tu proyecto<textarea name="mensaje" rows="4" required placeholder="Qué querés lograr, plazos, ejemplos que te gusten..."></textarea></label>
+        <button class="btn primary" type="submit"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Enviar por WhatsApp</button>
+      </form>
+      <div class="info">
+        <a class="btn ghost" href="mailto:facuweb386@gmail.com"><i class="fa-regular fa-envelope" aria-hidden="true"></i> facuweb386@gmail.com</a>
+        <a class="btn ghost" href="https://instagram.com/facu.web_" target="_blank" rel="noopener"><i class="fa-brands fa-instagram" aria-hidden="true"></i> @facu.web_</a>
+        <p class="script">¡Hagamos realidad tu idea!</p>
+      </div>
     </div>
   </section>
 </main>
 
-<footer>© 2026 Facundo Nahuel Muñoz Pereira · FacuDev</footer>
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div><a class="logo" href="#inicio"><i class="fa-solid fa-code" aria-hidden="true"></i> Facu<span>Dev</span></a><p>Páginas web, tiendas online y sistemas a medida para negocios y proyectos.</p></div>
+    <nav aria-label="Pie de página"><a href="#servicios">Servicios</a><a href="#proceso">Proceso</a><a href="#sobre-mi">Sobre mí</a><a href="#proyectos">Proyectos</a><a href="#contacto">Contacto</a></nav>
+    <div class="foot-links"><a href="https://wa.me/59896215385" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp</a><a href="https://instagram.com/facu.web_" target="_blank" rel="noopener"><i class="fa-brands fa-instagram" aria-hidden="true"></i> Instagram</a><a href="mailto:facuweb386@gmail.com"><i class="fa-regular fa-envelope" aria-hidden="true"></i> Email</a></div>
+  </div>
+  <p class="copy">© 2026 Facundo Nahuel Muñoz Pereira · FacuDev</p>
+</footer>
+<button class="to-top" id="toTop" aria-label="Volver arriba"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></button>
 
 <script>
 (function(){
-  var el=document.getElementById('typed');
-  if(!el||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
-  var words=['Programador Web','Desarrollador Full Stack','Creador de sistemas a medida'],w=0,c=words[0].length,del=true;
-  function tick(){
-    var t=words[w];
-    el.textContent=t.slice(0,c);
-    if(del){ if(c>0){c--;return setTimeout(tick,45);} del=false;w=(w+1)%words.length;return setTimeout(tick,350); }
-    if(c<words[w].length){c++;return setTimeout(tick,85);}
-    del=true;setTimeout(tick,2200);
+  var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  var $=function(s,r){return (r||document).querySelector(s)};
+  var $$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
+
+  /* Escritura del cargo */
+  var el=$('#typed');
+  if(el&&!reduce){
+    var words=['Programador Web','Desarrollador Full Stack','Creador de sistemas a medida'],w=0,c=words[0].length,del=true;
+    var tick=function(){
+      el.textContent=words[w].slice(0,c);
+      if(del){ if(c>0){c--;return setTimeout(tick,45);} del=false;w=(w+1)%words.length;return setTimeout(tick,350); }
+      if(c<words[w].length){c++;return setTimeout(tick,85);}
+      del=true;setTimeout(tick,2200);
+    };
+    setTimeout(tick,2500);
   }
-  setTimeout(tick,2500);
+
+  /* Aparición al hacer scroll */
+  if(!reduce&&'IntersectionObserver' in window){
+    var items=$$('.block h2,.block .sub,.cards article,.step,.group,.about>*,.project,.form,.info');
+    items.forEach(function(n,i){n.classList.add('reveal');n.style.setProperty('--d',((i%5)*0.09)+'s')});
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){
+      if(!e.isIntersecting)return; var n=e.target; n.classList.add('in'); io.unobserve(n);
+      setTimeout(function(){n.classList.remove('reveal','in');n.style.removeProperty('--d')},1300);
+    })},{threshold:.15,rootMargin:'0px 0px -40px 0px'});
+    items.forEach(function(n){io.observe(n)});
+  }
+
+  /* Sección activa en el menú */
+  var links=$$('.top nav a'),secs=$$('main section[id]');
+  if('IntersectionObserver' in window){
+    var spy=new IntersectionObserver(function(es){es.forEach(function(e){
+      if(!e.isIntersecting)return;
+      links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)});
+    })},{rootMargin:'-45% 0px -50% 0px'});
+    secs.forEach(function(s){spy.observe(s)});
+  }
+
+  /* Barra de progreso y botón de volver arriba */
+  var bar=$('#progress'),top=$('#toTop'),busy=false;
+  var onScroll=function(){
+    if(busy)return;busy=true;
+    requestAnimationFrame(function(){
+      var h=document.documentElement,max=h.scrollHeight-h.clientHeight;
+      bar.style.transform='scaleX('+(max>0?h.scrollTop/max:0)+')';
+      top.classList.toggle('show',h.scrollTop>600);
+      busy=false;
+    });
+  };
+  addEventListener('scroll',onScroll,{passive:true});onScroll();
+  top.addEventListener('click',function(){scrollTo({top:0,behavior:reduce?'auto':'smooth'})});
+
+  /* Formulario: abre WhatsApp con el mensaje */
+  $('#form').addEventListener('submit',function(e){
+    e.preventDefault();
+    var f=e.target,t='Hola Facundo, soy '+f.nombre.value.trim()+'. Necesito: '+f.tipo.value+'.\n\n'+f.mensaje.value.trim();
+    window.open('https://wa.me/59896215385?text='+encodeURIComponent(t),'_blank','noopener');
+  });
 })();
 </script>
 </body>
