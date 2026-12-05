@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Facundo Muñoz | Programador Web · FacuDev</title>
+<title>Facundo Muñoz | Programador Web · FAMU Technology</title>
 <meta name="description" content="Facundo Muñoz, programador web. Creo páginas web modernas, rápidas y personalizadas, tiendas online y sistemas a medida para hacer crecer tu negocio.">
 <link rel="canonical" href="https://facum22.github.io/PortafolioFacu/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="FacuDev | Facundo Muñoz, programador web">
+<meta property="og:title" content="FAMU Technology | Facundo Muñoz, programador web">
 <meta property="og:description" content="Páginas web, tiendas online y sistemas a medida para tu negocio o proyecto.">
 <meta property="og:image" content="https://facum22.github.io/PortafolioFacu/img/facundo.webp">
 <meta property="og:url" content="https://facum22.github.io/PortafolioFacu/">
@@ -24,12 +24,18 @@
 </script>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r=".7" fill="currentColor"/></symbol>
+<symbol id="i-wa" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path transform="translate(6.9 6.6) scale(.44)" stroke-width="3.9" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="3"/><path d="m21.5 7.5-9.5 6-9.5-6"/></symbol>
+<symbol id="i-code" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></symbol>
+</defs></svg>
 <a class="skip" href="#contenido">Saltar al contenido</a>
 <div class="progress" id="progress" aria-hidden="true"></div>
 
 <header class="top">
-  <a class="logo" href="#inicio" aria-label="FacuDev, inicio"><i class="fa-solid fa-code" aria-hidden="true"></i> Facu<span>Dev</span></a>
-  <nav aria-label="Principal">
+  <a class="logo" href="#inicio" aria-label="FAMU Technology, inicio"><svg class="ic code" aria-hidden="true"><use href="#i-code"/></svg><span class="brand"><b>FAMU</b><small>TECHNOLOGY</small></span></a>
+  <nav aria-label="Principal" id="menu">
     <a href="#inicio" class="on"><i class="fa-solid fa-house" aria-hidden="true"></i><span>Inicio</span></a>
     <a href="#servicios"><i class="fa-solid fa-gear" aria-hidden="true"></i><span>Servicios</span></a>
     <a href="#proceso"><i class="fa-solid fa-list-check" aria-hidden="true"></i><span>Proceso</span></a>
@@ -37,7 +43,8 @@
     <a href="#proyectos"><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>Proyectos</span></a>
     <a href="#contacto"><i class="fa-solid fa-envelope" aria-hidden="true"></i><span>Contacto</span></a>
   </nav>
-  <a class="btn-wa" href="https://wa.me/59896215385?text=Hola%20Facundo%2C%20vi%20tu%20portfolio" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i><span>Contactame</span></a>
+  <a class="btn-wa" href="https://wa.me/59896215385?text=Hola%20Facundo%2C%20vi%20tu%20portfolio" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg><span>Contactame</span></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><svg class="ic burger" viewBox="0 0 24 24" aria-hidden="true"><path class="l1" d="M4 7h16"/><path class="l2" d="M4 12h16"/><path class="l3" d="M4 17h16"/></svg></button>
 </header>
 
 <main id="contenido">
@@ -51,12 +58,19 @@
         <p class="lead">Creo <strong>páginas web</strong> modernas, rápidas y personalizadas para hacer crecer tu negocio o proyecto.</p>
         <div class="actions">
           <a class="btn primary" href="#proyectos"><i class="fa-solid fa-rocket" aria-hidden="true"></i> Ver mis proyectos</a>
-          <a class="btn ghost" href="#contacto"><i class="fa-regular fa-envelope" aria-hidden="true"></i> Contactar</a>
+          <a class="btn ghost" href="#contacto"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg> Contactar</a>
         </div>
+        <ul class="social" aria-label="Mis redes">
+          <li><a href="https://wa.me/59896215385?text=Hola%20Facundo%2C%20vi%20tu%20portfolio" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg></a></li>
+          <li><a href="https://instagram.com/facu.web_" target="_blank" rel="noopener" aria-label="Instagram @facu.web_" title="Instagram"><svg class="ic" aria-hidden="true"><use href="#i-ig"/></svg></a></li>
+          <li><a href="mailto:facuweb386@gmail.com" aria-label="Correo electrónico" title="Correo"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg></a></li>
+        </ul>
       </div>
-      <div class="hero-visual" aria-hidden="true">
-        <svg class="neon" viewBox="0 0 120 90" fill="none" stroke="#c4a8ff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M38 20 12 45l26 25M82 20l26 25-26 25M70 12 50 78"/></svg>
-        <div class="win">
+      <div class="hero-visual">
+        <div class="portrait">
+          <img src="img/facundo.webp" width="720" height="788" fetchpriority="high" alt="Retrato de Facundo Muñoz frente a su monitor con código abierto">
+          <svg class="neon" aria-hidden="true" viewBox="0 0 120 90" fill="none" stroke="#c4a8ff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M38 20 12 45l26 25M82 20l26 25-26 25M70 12 50 78"/></svg>
+          <div class="win" aria-hidden="true">
           <div class="dots"><i></i><i></i><i></i></div>
 <pre><span class="k">const</span> <span class="v">facu</span> = {
   <span class="p">rol</span>: <span class="s">"Programador Web"</span>,
@@ -64,6 +78,7 @@
   <span class="p">pedidos</span>: <span class="s">"online"</span>,
   <span class="p">disponible</span>: <span class="k">true</span>
 };</pre>
+        </div>
         </div>
       </div>
     </div>
@@ -93,7 +108,7 @@
   </section>
   <section id="sobre-mi" class="block wrap">
     <div class="about">
-      <img class="foto" src="img/facundo.webp" width="720" height="788" loading="lazy" alt="Facundo Muñoz en su escritorio de trabajo, con código abierto en el monitor">
+      <img class="foto" src="img/espacio.webp" width="450" height="562" loading="lazy" alt="Escritorio de trabajo de Facundo, con código abierto en el monitor">
       <div>
         <h2><span class="dash" aria-hidden="true"></span>Sobre <em>mí</em></h2>
         <p>Soy un desarrollador web apasionado por la tecnología y el diseño digital. Me especializo en crear soluciones eficientes, con un enfoque en la experiencia del usuario y el rendimiento.</p>
@@ -149,6 +164,12 @@
         <ul class="chips"><li>HTML</li><li>CSS</li><li>Frontend</li></ul>
         <a class="link" href="https://tallerelchala.com" target="_blank" rel="noopener">Ver proyecto <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
       </article>
+      <article class="project">
+        <h3>Página de cumpleaños</h3>
+        <p class="kind">Sitio web personalizado</p>
+        <p>Página web de cumpleaños hecha como regalo, con diseño y detalles pensados especialmente para la ocasión.</p>
+        <ul class="chips"><li>Frontend</li><li>Diseño personalizado</li></ul>
+      </article>
     </div>
   </section>
 
@@ -165,11 +186,11 @@
           </select>
         </label>
         <label>Contame sobre tu proyecto<textarea name="mensaje" rows="4" required placeholder="Qué querés lograr, plazos, ejemplos que te gusten..."></textarea></label>
-        <button class="btn primary" type="submit"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Enviar por WhatsApp</button>
+        <button class="btn primary" type="submit"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg> Enviar por WhatsApp</button>
       </form>
       <div class="info">
-        <a class="btn ghost" href="mailto:facuweb386@gmail.com"><i class="fa-regular fa-envelope" aria-hidden="true"></i> facuweb386@gmail.com</a>
-        <a class="btn ghost" href="https://instagram.com/facu.web_" target="_blank" rel="noopener"><i class="fa-brands fa-instagram" aria-hidden="true"></i> @facu.web_</a>
+        <a class="btn ghost" href="mailto:facuweb386@gmail.com"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg> facuweb386@gmail.com</a>
+        <a class="btn ghost" href="https://instagram.com/facu.web_" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-ig"/></svg> @facu.web_</a>
         <p class="script">¡Hagamos realidad tu idea!</p>
       </div>
     </div>
@@ -178,13 +199,14 @@
 
 <footer class="foot">
   <div class="wrap foot-grid">
-    <div><a class="logo" href="#inicio"><i class="fa-solid fa-code" aria-hidden="true"></i> Facu<span>Dev</span></a><p>Páginas web, tiendas online y sistemas a medida para negocios y proyectos.</p></div>
+    <div><a class="logo" href="#inicio"><svg class="ic code" aria-hidden="true"><use href="#i-code"/></svg><span class="brand"><b>FAMU</b><small>TECHNOLOGY</small></span></a><p>Páginas web, tiendas online y sistemas a medida para negocios y proyectos.</p></div>
     <nav aria-label="Pie de página"><a href="#servicios">Servicios</a><a href="#proceso">Proceso</a><a href="#sobre-mi">Sobre mí</a><a href="#proyectos">Proyectos</a><a href="#contacto">Contacto</a></nav>
-    <div class="foot-links"><a href="https://wa.me/59896215385" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp</a><a href="https://instagram.com/facu.web_" target="_blank" rel="noopener"><i class="fa-brands fa-instagram" aria-hidden="true"></i> Instagram</a><a href="mailto:facuweb386@gmail.com"><i class="fa-regular fa-envelope" aria-hidden="true"></i> Email</a></div>
+    <div class="foot-links"><a href="https://wa.me/59896215385" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg> WhatsApp</a><a href="https://instagram.com/facu.web_" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-ig"/></svg> Instagram</a><a href="mailto:facuweb386@gmail.com"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg> Email</a></div>
   </div>
-  <p class="copy">© 2026 Facundo Nahuel Muñoz Pereira · FacuDev</p>
+  <p class="copy">© 2026 Facundo Nahuel Muñoz Pereira · FAMU Technology</p>
 </footer>
-<button class="to-top" id="toTop" aria-label="Volver arriba"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></button>
+<a class="wa-float" href="https://wa.me/59896215385?text=Hola%20Facundo%2C%20vi%20tu%20portfolio" target="_blank" rel="noopener" aria-label="Escribime por WhatsApp"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg></a>
+<button class="to-top" id="toTop" aria-label="Volver arriba"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 
 <script>
 (function(){
@@ -246,6 +268,18 @@
     var f=e.target,t='Hola Facundo, soy '+f.nombre.value.trim()+'. Necesito: '+f.tipo.value+'.\n\n'+f.mensaje.value.trim();
     window.open('https://wa.me/59896215385?text='+encodeURIComponent(t),'_blank','noopener');
   });
+})();
+</script>
+<script>
+(function(){
+  var b=document.getElementById('menuBtn'),n=document.getElementById('menu');
+  if(!b||!n)return;
+  var set=function(o){n.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Cerrar menú':'Abrir menú')};
+  b.addEventListener('click',function(e){e.stopPropagation();set(!n.classList.contains('open'))});
+  n.addEventListener('click',function(e){if(e.target.closest('a'))set(false)});
+  document.addEventListener('click',function(e){if(!e.target.closest('.top'))set(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){set(false);b.focus()}});
+  matchMedia('(min-width:901px)').addEventListener('change',function(){set(false)});
 })();
 </script>
 </body>
